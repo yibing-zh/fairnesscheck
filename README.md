@@ -1,0 +1,1 @@
+# This project used AIF360 to do the fairness check of a logistic regression model trained on COMPAS dataset. The relevant audit tool can be found on github https://github.com/Trusted-AI/AIF360, and dataset can be found on Kaggle https://www.kaggle.com/datasets/danofer/compass 
